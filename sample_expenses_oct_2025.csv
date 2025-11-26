@@ -1,0 +1,9 @@
+category_name,type,amount,date,note
+Groceries,expense,2500.00,2025-10-01,Weekly grocery shopping
+Transportation,expense,800.00,2025-10-05,Fuel and parking
+Entertainment,expense,1200.00,2025-10-10,Movie tickets and dinner
+Utilities,expense,3500.00,2025-10-15,Electricity and water bill
+Healthcare,expense,1500.00,2025-10-20,Medical checkup
+Shopping,expense,3000.00,2025-10-25,Clothing and accessories
+Food,expense,1800.00,2025-10-08,Restaurant meals
+Education,expense,2500.00,2025-10-12,Online course fees

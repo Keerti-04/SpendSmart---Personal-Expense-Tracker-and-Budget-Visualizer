@@ -1,0 +1,13 @@
+category_name,type,amount,date,note
+Groceries,expense,2800.00,2025-11-01,Monthly grocery shopping
+Transportation,expense,950.00,2025-11-05,Fuel and public transport
+Entertainment,expense,1600.00,2025-11-10,Concert tickets and dining
+Utilities,expense,3200.00,2025-11-15,Electricity and internet bill
+Healthcare,expense,1200.00,2025-11-20,Pharmacy and vitamins
+Shopping,expense,2500.00,2025-11-25,Black Friday deals
+Dining Out,expense,2100.00,2025-11-08,Thanksgiving dinner
+Education,expense,1800.00,2025-11-12,Book purchases
+Home Maintenance,expense,1900.00,2025-11-18,Appliance repair
+Personal Care,expense,1100.00,2025-11-22,Spa treatment
+Insurance,expense,2500.00,2025-11-03,Car insurance premium
+Subscription,expense,800.00,2025-11-15,Streaming services
